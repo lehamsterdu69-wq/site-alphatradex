@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#0a1430"/>
+      <stop offset="100%" stop-color="#02030A"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g fill="none" stroke="#1E64F0" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" transform="translate(360,180) scale(5)">
+    <path d="M4 46 L12 18 L20 46 M8 36 L16 36"/>
+    <path d="M28 18 L36 18 L32 18 L32 46"/>
+  </g>
+  <text x="600" y="520" font-family="Space Grotesk, sans-serif" font-size="58" fill="#ffffff" text-anchor="middle" font-weight="600">AlphaTradeX — Autonomous AI Trading</text>
+</svg>

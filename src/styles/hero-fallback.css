@@ -1,0 +1,26 @@
+.hero-fallback {
+  position: relative;
+  height: 100vh;
+  min-height: 640px;
+  width: 100%;
+  background:
+    radial-gradient(120% 80% at 50% 30%, rgba(30, 100, 240, 0.12), transparent 60%),
+    var(--atx-black);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 0 clamp(48px, 9vh, 120px);
+}
+.hero-fallback__mark {
+  position: absolute;
+  top: 38%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: clamp(120px, 22vw, 320px);
+  font-weight: 700;
+  letter-spacing: -0.06em;
+  color: #fff;
+  opacity: 0.06;
+  pointer-events: none;
+  user-select: none;
+}
